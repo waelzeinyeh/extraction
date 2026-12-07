@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="stylesheet" type="text/css" href="bootstrap.css">
+	<script type="text/javascript" src="paper.js"></script>
+	<script type="text/paperscript" src="ampoule.js" canvas="ampoule_canvas"></script>
+
+	<title>L'extraction liquide/liquide</title>
+</head>
+
+<body>
+	<div class="container-fluid">
+		<div class="row align-items-center">
+			<div class="col-12 text-center">
+				<h1>L'extraction liquide/liquide</h1>
+			</div>
+		</div>
+		<div class="row align-items-center justify-content-center">
+			<div class="col-auto">
+				<div
+					style="padding: 0.5rem 0.5rem 0.5rem 0.5rem;margin: 0.5rem 0.5rem 0.5rem 0.5rem; border-radius:10px; border-width:1px;border-style: solid">
+					<h5>Paramètres initiaux</h5>
+					<div>Vol. solvant initial <input id="solivol_input" type="number" min="1" max="20"
+							style="width: 3rem;height: 1.3rem;">
+						mL</div>
+					<div>Vol. solvant d'extraction <input id="solevol_input" type="number" min="1" max="20"
+							style="width: 3rem;height: 1.3rem;"> mL</div>
+					<div>Densité solvant initial <input id="deni_input" type="number" min="0.1" step="0.1"
+							style="width: 3rem;height: 1.3rem;"></div>
+					<div>Densité solvant d'extraction <input id="dene_input" type="number" min="0.1" step="0.1"
+							style="width: 3rem;height: 1.3rem;"></div>
+					<div>Coeff. de partage (solubilité dans solvant d'extraction / initial) <input id="lambda_input"
+							type="number" min="0.1" step="0.1" style="width: 3rem;height: 1.3rem;"></div>
+					<div>Conc. de départ dans le solvant initial <input id="soliconc_input" type="number" min="1"
+							max="100" style="width: 3rem;height: 1.3rem;"> mg/L</div>
+					<div>Quantité initiale totale <input id="q_input" type="number" style="width: 3rem;height: 1.3rem;">
+						µg</div>
+				</div>
+				<div
+					style="padding: 0.5rem 0.5rem 0.5rem 0.5rem; margin: 0.5rem 0.5rem 0.5rem 0.5rem; border-radius: 10px; border-width:1px;border-style: solid">
+					<h5>Contrôles</h5>
+					<div><input type="checkbox" id="show" checked> Montrer les réponses sur la figure</div>
+					<div><input id="extract_but" type="button" value="Extraire" style="margin:0.2rem"> ... secouer
+						l'ampoule et réaliser l'extraction</div>
+					<div><input id="trans_but" type="button" value="Transférer" style="margin:0.2rem"> ...
+						transférer
+						les solutions dans les bechers</div>
+					<div><input id="recup_but" type="button" value="Récupérer" style="margin:0.2rem"> ... récupérer
+						le
+						solvant initial dans l'ampoule</div>
+					<div><input id="ajout_but" type="button" value="Ajouter" style="margin:0.2rem"><input
+							id="ajout_input" type="number" min="1" max="20" step="1"
+							style="width: 3rem;;height: 1.3rem;"> mL ... rajouter du solvant d'extraction</div>
+					<div><br><br><input id="init_but" type="button" value="Initialiser" style="margin:0.2rem"> ...
+						recharger l'application</div>
+				</div>
+			</div>
+			<div class="col-auto text-center">
+				<canvas id="ampoule_canvas"
+					style="height: 350px; width : 650px; border-radius:10px; border-width:1px; border-style: solid"
+					keepalive="true"></canvas>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-12 text-center">
+				<h6>Wael ZEINYEH - Equipe de chimie analytique - ISPB Faculté de Pharmacie de Lyon - 2023</h6>
+			</div>
+		</div>
+	</div>
+</body>
+<!-- <script type="text/javascript" src="java.js"></script> -->
+</html>
